@@ -1,0 +1,11 @@
+Patient_ID,Age,Gender,Diet_Type,Daily_Calories,Protein_g,Carbs_g,Fat_g,BMI,Fasting_Glucose,Cholesterol_LDL
+1,45,Male,Mediterranean,2100,90,200,75,24.5,95,110
+2,34,Female,Keto,1800,110,30,140,28.1,88,135
+3,52,Male,Standard,2600,80,300,90,31.2,112,155
+4,29,Female,Vegan,1950,65,260,60,22.4,85,98
+5,61,Male,Standard,2400,85,280,85,29.8,108,142
+6,38,Female,Mediterranean,2000,85,210,70,23.9,92,105
+7,47,Male,Keto,2200,120,40,160,26.5,89,140
+8,55,Female,Standard,2100,70,250,80,27.4,101,128
+9,31,Male,Vegan,2300,75,310,70,24.1,87,95
+10,49,Female,Mediterranean,1900,80,190,65,25.2,94,108
